@@ -1,4 +1,4 @@
 #See how to configure the modules:
-- RSS Reader
+- [Configuration: RSS Reader](https://github.com/ibiBgOR/centr/wiki/Configuration:-RSS-Reader)
 - Soundcloud
 - Reddit
