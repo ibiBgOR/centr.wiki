@@ -1,8 +1,8 @@
 # See how to configure the modules:
+- [Configuration: GitHub](https://github.com/ibiBgOR/centr/wiki/Configuration:-GitHub)
 - [Configuration: Reddit](https://github.com/ibiBgOR/centr/wiki/Configuration:-Reddit)
 - [Configuration: RSS Reader](https://github.com/ibiBgOR/centr/wiki/Configuration:-RSS-Reader)
 - [Configuration: Soundcloud](https://github.com/ibiBgOR/centr/wiki/Configuration:-Soundcloud)
-- [Configuration: GitHub](https://github.com/ibiBgOR/centr/wiki/Configuration:-GitHub)
 
 # How to integrate KeePass?:
 For the KeePass integration you need to edit the following part from the config_template.py (config.py)
